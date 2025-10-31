@@ -1,0 +1,5 @@
+{
+  "name": "Solar Project Feasibility Report Generator",
+  "description": "A web application that generates a professional and visually appealing feasibility report for a solar energy project based on provided data.",
+  "requestFramePermissions": []
+}
